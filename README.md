@@ -5,7 +5,7 @@ backed by [libdeflate](https://github.com/ebiggers/libdeflate). Reuse compressor
 and decompressor handles and supply your own buffers: compression and
 decompression make no per-call allocations or input copies.
 
-**[API reference and executable examples](API.md)** · [Performance](bench/README.md)
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-deflate/) · [API reference](https://sstadick.github.io/gooseverse/goose-deflate/api/)** · [Performance](bench/README.md)
 
 ## Get started
 
