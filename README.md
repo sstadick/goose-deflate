@@ -51,8 +51,8 @@ fn main() {
 
 Requires Goose with package `c_headers` and CMake support, CMake 3.20+, and a
 native C compiler. Development and CI pin Goose
-[`1838de45`](https://github.com/aardappel/goose/commit/1838de45b8823cac6c3e02a431f0134012212d39)
-(`v2026.4-86-g1838de4`, runtime `68cc5acec0ef`). The original
+[`052dc6ff`](https://github.com/aardappel/goose/commit/052dc6ff8d749decc0346ee1bb73dc2772385115)
+(`v2026.6`, runtime `7dae532b125a`). The original
 [`74c641c5`](https://github.com/aardappel/goose/commit/74c641c5ac6d762e57e3177678fe9dea414d042a)
 baseline also passes the Linux x86-64 checks; the recorded benchmarks retain
 that compiler and their original measurements.
